@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hawley Lane Opticians — Trumbull, CT</title>
+<meta name="description" content="Family eye care and designer eyewear at Hawley Lane Mall in Trumbull, CT. Comprehensive eye exams $99, most vision plans accepted. Book online with Dr. Capasso and Dr. Swift.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --maroon:#7a0002; --maroon-2:#5a0001; --maroon-wash:#f4e9e9;
+    --ink:#241c1c; --muted:#6c5f5f; --line:#e7ddd8;
+    --cream:#fbf7f2; --paper:#ffffff; --gold:#b8894a;
+    --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,sans-serif;
+    --wrap:1140px; --r:14px;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{max-width:100%}
+  h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+  section{scroll-margin-top:92px}
+  .eyebrow{font:600 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--maroon)}
+  .btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;font:600 15px var(--sans);
+    padding:13px 24px;cursor:pointer;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+  .btn-primary{background:var(--maroon);color:#fff;box-shadow:0 8px 22px rgba(122,0,2,.24)}
+  .btn-primary:hover{transform:translateY(-1px);background:var(--maroon-2);box-shadow:0 12px 28px rgba(122,0,2,.3)}
+  .btn-ghost{background:transparent;color:var(--maroon);border:1.5px solid rgba(122,0,2,.3)}
+  .btn-ghost:hover{background:var(--maroon-wash)}
+
+  /* top strip */
+  .strip{background:var(--maroon-2);color:#f6e7df;font-size:13px}
+  .strip .wrap{display:flex;gap:18px;align-items:center;justify-content:center;flex-wrap:wrap;padding-block:7px;text-align:center}
+  .strip b{color:#fff;font-weight:600}
+  .strip .dot{opacity:.4}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(251,247,242,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;gap:20px;padding-block:14px}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none;margin-right:auto}
+  .mark{width:38px;height:38px;flex:none}
+  .brand .name{font-family:var(--serif);font-weight:600;font-size:19px;letter-spacing:.01em;line-height:1}
+  .brand .sub{font:600 10px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+  nav{display:flex;gap:26px;align-items:center}
+  nav a{text-decoration:none;font-weight:500;font-size:15px;color:var(--ink);opacity:.82}
+  nav a:hover{opacity:1;color:var(--maroon)}
+  .header-cta{display:flex;align-items:center;gap:14px}
+  .header-cta .tel{font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}
+  @media(max-width:860px){nav{display:none}.header-cta .tel{display:none}}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;background:
+    radial-gradient(1200px 520px at 82% -10%, rgba(122,0,2,.10), transparent 60%),
+    radial-gradient(900px 500px at 0% 110%, rgba(184,137,74,.12), transparent 55%),
+    var(--cream)}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding-block:76px 72px}
+  .hero h1{font-size:clamp(40px,6vw,66px);letter-spacing:-.015em}
+  .hero h1 em{font-style:italic;color:var(--maroon)}
+  .hero p.lead{font-size:19px;color:var(--muted);max-width:30em;margin:22px 0 30px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+  .hero .micro{margin-top:22px;font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px}
+  .hero .micro svg{color:var(--maroon)}
+  /* hero visual: stylised frames wall */
+  .hero-art{position:relative;aspect-ratio:1/1;border-radius:24px;overflow:hidden;
+    background:linear-gradient(145deg,#2a1414,#4a0f10 55%,var(--maroon));box-shadow:0 30px 60px -24px rgba(90,0,1,.55);
+    display:grid;place-items:center}
+  .hero-art .halo{position:absolute;inset:0;background:radial-gradient(420px 420px at 70% 25%,rgba(255,220,190,.22),transparent 60%)}
+  .hero-art .card{position:absolute;bottom:20px;left:20px;right:20px;background:rgba(255,255,255,.96);border-radius:14px;padding:16px 18px;
+    display:flex;align-items:center;gap:14px;box-shadow:0 14px 30px rgba(0,0,0,.28)}
+  .hero-art .card .dinfo{line-height:1.25}
+  .hero-art .card .dinfo b{font-family:var(--serif);font-size:16px}
+  .hero-art .card .dinfo span{font-size:13px;color:var(--muted)}
+  .hero-art .card .stars{margin-left:auto;color:var(--gold);font-size:15px;letter-spacing:2px}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:34px;padding-block:48px}.hero-art{max-width:420px;margin:0 auto;width:100%}}
+
+  /* insurance / trust */
+  .trust{background:var(--paper);border-block:1px solid var(--line)}
+  .trust .wrap{padding-block:26px;display:flex;align-items:center;gap:14px 30px;flex-wrap:wrap;justify-content:center;text-align:center}
+  .trust .label{font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .trust .plan{font-family:var(--serif);font-weight:600;font-size:17px;color:var(--ink);opacity:.85}
+
+  /* generic section */
+  .band{padding-block:84px}
+  .band.alt{background:var(--paper)}
+  .band-head{max-width:620px;margin:0 auto 46px;text-align:center}
+  .band-head h2{font-size:clamp(30px,4.4vw,44px);letter-spacing:-.01em;margin-top:12px}
+  .band-head p{color:var(--muted);font-size:17px;margin:14px 0 0}
+
+  /* services */
+  .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+  .svc{background:var(--cream);border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s,box-shadow .2s}
+  .band.alt .svc{background:var(--paper)}
+  .svc:hover{border-color:rgba(122,0,2,.35);transform:translateY(-3px);box-shadow:0 16px 36px -22px rgba(90,0,1,.4)}
+  .svc .ic{width:46px;height:46px;border-radius:12px;background:var(--maroon-wash);color:var(--maroon);display:grid;place-items:center;margin-bottom:16px}
+  .svc h3{font-size:21px}
+  .svc .desc{color:var(--muted);font-size:14.5px;margin:8px 0 18px;flex:1}
+  .svc .meta{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:14px}
+  .svc .price{font-family:var(--serif);font-weight:600;font-size:20px}
+  .svc .price.free{color:var(--gold)}
+  .svc .dur{font-size:13px;color:var(--muted)}
+
+  /* doctors */
+  .docs{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .doc{display:flex;gap:20px;align-items:center;background:var(--cream);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+  .band.alt .doc{background:var(--paper)}
+  .doc .av{width:76px;height:76px;flex:none;border-radius:50%;background:linear-gradient(145deg,var(--maroon),#3a0a0b);color:#fff;
+    display:grid;place-items:center;font-family:var(--serif);font-weight:600;font-size:26px;letter-spacing:.02em}
+  .doc h3{font-size:21px}
+  .doc .role{color:var(--maroon);font-weight:600;font-size:13px;letter-spacing:.04em;text-transform:uppercase;margin-top:3px}
+  .doc p{color:var(--muted);font-size:14.5px;margin:8px 0 0}
+  @media(max-width:620px){.docs{grid-template-columns:1fr}}
+
+  /* why band */
+  .why{background:linear-gradient(150deg,#2a1414,#5a0001 60%,var(--maroon));color:#f7ece6}
+  .why .wrap{padding-block:72px}
+  .why h2{color:#fff;font-size:clamp(28px,4vw,40px);text-align:center;margin-bottom:40px}
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px}
+  .why-grid .it{text-align:center}
+  .why-grid .it .n{font-family:var(--serif);font-size:40px;color:var(--gold);font-weight:600}
+  .why-grid .it h3{color:#fff;font-size:19px;margin:6px 0 6px}
+  .why-grid .it p{color:#e8d4cb;font-size:14.5px;margin:0}
+
+  /* book */
+  #book .band-head{margin-bottom:30px}
+  .book-shell{max-width:840px;margin:0 auto;background:var(--paper);border:1px solid var(--line);border-radius:20px;
+    padding:10px;box-shadow:0 24px 60px -34px rgba(90,0,1,.4);overflow:hidden}
+  #booking-widget{min-height:560px;border-radius:14px;overflow:hidden}
+  .book-fallback{text-align:center;padding:40px 20px;color:var(--muted)}
+  .book-fallback a{color:var(--maroon);font-weight:600}
+
+  /* visit */
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .visit h2{font-size:clamp(28px,4vw,40px);margin-bottom:8px}
+  .visit .addr{font-size:17px;color:var(--muted);margin:16px 0 22px}
+  .visit .addr b{color:var(--ink);font-family:var(--serif);font-weight:600;font-size:19px;display:block;margin-bottom:4px}
+  .hours{width:100%;border-collapse:collapse;background:var(--cream);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+  .band.alt .hours{background:var(--paper)}
+  .hours td{padding:11px 18px;border-bottom:1px solid var(--line);font-size:15px}
+  .hours tr:last-child td{border-bottom:0}
+  .hours td:first-child{font-weight:600}
+  .hours td:last-child{text-align:right;color:var(--muted)}
+  .hours tr.today{background:var(--maroon-wash)}
+  .hours tr.today td{color:var(--maroon);font-weight:600}
+  .mapcard{aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);position:relative;
+    background:linear-gradient(135deg,#efe7df,#e3d6cb);display:grid;place-items:center;text-align:center}
+  .mapcard .pin{color:var(--maroon)}
+  .mapcard a{position:absolute;inset:0;display:grid;place-content:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:600}
+  @media(max-width:760px){.visit{grid-template-columns:1fr;gap:28px}}
+
+  /* footer */
+  footer{background:#1c1312;color:#cbb9b2;padding-block:48px 30px;font-size:14px}
+  footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:34px}
+  footer .name{font-family:var(--serif);color:#fff;font-size:20px;font-weight:600}
+  footer h4{color:#fff;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}
+  footer a{display:block;color:#cbb9b2;text-decoration:none;padding:4px 0}
+  footer a:hover{color:#fff}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#9c8880;font-size:12.5px}
+  .foot-bottom .powered{opacity:.85}
+  @media(max-width:620px){footer .wrap{grid-template-columns:1fr 1fr}footer .name-col{grid-column:1/-1}}
+</style>
+</head>
+<body>
+
+<!-- top strip -->
+<div class="strip"><div class="wrap">
+  <span>📍 <b>Hawley Lane Mall</b>, Trumbull, CT</span>
+  <span class="dot">•</span>
+  <span>📞 <b>203-378-9462</b></span>
+  <span class="dot">•</span>
+  <span>Most vision plans accepted — <b>VSP · EyeMed · Anthem</b> &amp; more</span>
+</div></div>
+
+<!-- header -->
+<header><div class="wrap">
+  <a class="brand" href="#top">
+    <svg class="mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+      <circle cx="24" cy="24" r="23" fill="#7a0002"/>
+      <path d="M8 24c4-7 10-10.5 16-10.5S36 17 40 24c-4 7-10 10.5-16 10.5S12 31 8 24Z" stroke="#fff" stroke-width="2.4"/>
+      <circle cx="24" cy="24" r="6.5" fill="#fff"/><circle cx="24" cy="24" r="3" fill="#7a0002"/>
+    </svg>
+    <span><span class="name">Hawley Lane Opticians</span><span class="sub">Trumbull · Est. Eye Care</span></span>
+  </a>
+  <nav>
+    <a href="#services">Eye Care</a>
+    <a href="#doctors">Our Doctors</a>
+    <a href="#why">Eyewear</a>
+    <a href="#visit">Visit Us</a>
+  </nav>
+  <div class="header-cta">
+    <a class="tel" href="tel:+12033789462">203-378-9462</a>
+    <a class="btn btn-primary" href="#book">Book an Exam</a>
+  </div>
+</div></header>
+
+<!-- hero -->
+<a id="top"></a>
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Trumbull, CT · Hawley Lane Mall</span>
+    <h1>Clear vision, <em>beautifully</em> framed.</h1>
+    <p class="lead">Comprehensive family eye exams and a curated selection of designer frames — all under one roof, with the same friendly faces you've trusted for years.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#book">Book an eye exam
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="btn btn-ghost" href="tel:+12033789462">Call 203-378-9462</a>
+    </div>
+    <div class="micro">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6 9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Exams from $99 · most insurance accepted · evenings &amp; weekends
+    </div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="halo"></div>
+    <svg width="60%" viewBox="0 0 220 110" fill="none">
+      <g stroke="#ffd9c2" stroke-width="3" opacity=".9">
+        <circle cx="62" cy="55" r="40"/><circle cx="158" cy="55" r="40"/>
+        <path d="M102 50c6-4 10-4 16 0"/><path d="M22 48 2 40M198 48l20-8"/>
+      </g>
+    </svg>
+    <div class="card">
+      <div class="av" style="width:46px;height:46px;border-radius:50%;background:#7a0002;color:#fff;display:grid;place-items:center;font-family:var(--serif);font-weight:600">HL</div>
+      <div class="dinfo"><b>Walk-ins welcome</b><span>Frame styling &amp; repairs, no appointment needed</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- trust -->
+<div class="trust"><div class="wrap">
+  <span class="label">In-network with</span>
+  <span class="plan">VSP</span><span class="plan">EyeMed</span><span class="plan">Anthem</span>
+  <span class="plan">UnitedHealthcare</span><span class="plan">Spectera</span><span class="plan">ConnectiCare</span>
+  <span class="plan">HUSKY / Medicaid</span>
+</div></div>
+
+<!-- services -->
+<section id="services" class="band"><div class="wrap">
+  <div class="band-head">
+    <span class="eyebrow">Eye Care</span>
+    <h2>Everything your eyes need, in one visit.</h2>
+    <p>From annual checkups to contact fittings and quick frame repairs — booked online in under a minute.</p>
+  </div>
+  <div class="svc-grid">
+
+    <article class="svc">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/></svg></div>
+      <h3>Comprehensive Eye Exam</h3>
+      <div class="desc">Full eye-health and vision exam with the doctor. $99 without insurance; most vision plans accepted.</div>
+      <div class="meta"><span class="price">$99</span><span class="dur">45 min</span></div>
+    </article>
+
+    <article class="svc">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.4-7 10-7 10Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+      <h3>Children's Eye Exam</h3>
+      <div class="desc">A gentle, thorough exam designed for kids — healthy vision sets them up for school and sports.</div>
+      <div class="meta"><span class="price">$99</span><span class="dur">30 min</span></div>
+    </article>
+
+    <article class="svc">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/></svg></div>
+      <h3>Contact Lens Exam &amp; Fitting</h3>
+      <div class="desc">Contact-lens evaluation and fitting, in addition to a comprehensive exam. Find the lens that fits your day.</div>
+      <div class="meta"><span class="price">$65</span><span class="dur">30 min</span></div>
+    </article>
+
+    <article class="svc">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="7" cy="15" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="15" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M11 14c.6-.5 1.4-.5 2 0M3 13l-1-3m19 3 1-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+      <h3>Eyeglass Fitting &amp; Styling</h3>
+      <div class="desc">Browse frames and get measured for new glasses or sunglasses with a stylist's eye. Complimentary.</div>
+      <div class="meta"><span class="price free">Complimentary</span><span class="dur">30 min</span></div>
+    </article>
+
+    <article class="svc">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2-2 2.6-2.6Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+      <h3>Frame Adjustment &amp; Repair</h3>
+      <div class="desc">Adjustments and minor repairs to keep your glasses comfortable. Walk-ins welcome too.</div>
+      <div class="meta"><span class="price free">Complimentary</span><span class="dur">15 min</span></div>
+    </article>
+
+    <article class="svc" style="background:linear-gradient(150deg,#7a0002,#4a0a0b);color:#fff;border:0;justify-content:center;align-items:flex-start">
+      <h3 style="color:#fff">Not sure what you need?</h3>
+      <div class="desc" style="color:#f0dcd4">Book a comprehensive exam and the doctor will guide you — glasses, contacts, or just a healthy checkup.</div>
+      <a class="btn" style="background:#fff;color:var(--maroon)" href="#book">Book now</a>
+    </article>
+
+  </div>
+</div></section>
+
+<!-- doctors -->
+<section id="doctors" class="band alt"><div class="wrap">
+  <div class="band-head">
+    <span class="eyebrow">Our Doctors</span>
+    <h2>Care from optometrists who know your name.</h2>
+  </div>
+  <div class="docs">
+    <article class="doc">
+      <div class="av">RC</div>
+      <div>
+        <h3>Dr. Raphael Capasso, O.D.</h3>
+        <div class="role">Optometrist</div>
+        <p>Comprehensive vision and eye-health exams for the whole family, from first glasses to ongoing care.</p>
+      </div>
+    </article>
+    <article class="doc">
+      <div class="av">RS</div>
+      <div>
+        <h3>Dr. Roderick Swift, O.D.</h3>
+        <div class="role">Optometrist</div>
+        <p>Contact-lens fittings and personalized eye care, helping you see clearly and comfortably every day.</p>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<!-- why -->
+<section id="why" class="why"><div class="wrap">
+  <h2>Why neighbors choose Hawley Lane</h2>
+  <div class="why-grid">
+    <div class="it"><div class="n">1 visit</div><h3>Exams + eyewear together</h3><p>See the doctor and pick your frames in a single, easy appointment.</p></div>
+    <div class="it"><div class="n">$99</div><h3>Straightforward pricing</h3><p>A clear exam price and most major vision plans accepted in-network.</p></div>
+    <div class="it"><div class="n">6 days</div><h3>Open evenings &amp; Saturdays</h3><p>Hours that fit around work and school, right inside Hawley Lane Mall.</p></div>
+    <div class="it"><div class="n">Walk-in</div><h3>Repairs on the spot</h3><p>Bent frame or loose screw? Pop in — adjustments are complimentary.</p></div>
+  </div>
+</div></section>
+
+<!-- book -->
+<section id="book" class="band"><div class="wrap">
+  <div class="band-head">
+    <span class="eyebrow">Book Online</span>
+    <h2>Reserve your appointment</h2>
+    <p>Pick a service, choose a doctor and time, and you're set. Confirmation lands in your inbox instantly.</p>
+  </div>
+  <div class="book-shell">
+    <div id="booking-widget">
+      <div class="book-fallback">Loading live booking… if it doesn't appear, <a href="https://book.invubook.com/hawleylane" target="_blank" rel="noopener">book here</a> or call <a href="tel:+12033789462">203-378-9462</a>.</div>
+    </div>
+  </div>
+</div></section>
+
+<!-- visit -->
+<section id="visit" class="band alt"><div class="wrap">
+  <div class="visit">
+    <div>
+      <span class="eyebrow">Visit Us</span>
+      <h2>Find us in Trumbull</h2>
+      <div class="addr">
+        <b>Hawley Lane Opticians</b>
+        Hawley Lane Mall<br>Trumbull, CT 06611<br>
+        <a href="tel:+12033789462" style="color:var(--maroon);font-weight:600;text-decoration:none">203-378-9462</a>
+      </div>
+      <a class="btn btn-primary" href="#book">Book an eye exam</a>
+    </div>
+    <div>
+      <table class="hours" id="hours">
+        <tr data-d="1"><td>Monday</td><td>10:00 AM – 8:00 PM</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>10:00 AM – 7:00 PM</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>10:00 AM – 7:00 PM</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>10:00 AM – 8:00 PM</td></tr>
+        <tr data-d="5"><td>Friday</td><td>10:00 AM – 6:00 PM</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>10:00 AM – 4:00 PM</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <div class="mapcard" style="margin-top:16px">
+        <a href="https://maps.google.com/?q=Hawley+Lane+Mall+Trumbull+CT" target="_blank" rel="noopener">
+          <svg class="pin" width="34" height="34" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.8"/></svg>
+          Open in Google Maps
+        </a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- footer -->
+<footer><div class="wrap">
+  <div class="name-col">
+    <div class="name">Hawley Lane Opticians</div>
+    <p style="max-width:34ch;margin:12px 0 0">Family eye care and designer eyewear at Hawley Lane Mall, Trumbull, CT.</p>
+  </div>
+  <div>
+    <h4>Eye Care</h4>
+    <a href="#services">Eye exams</a>
+    <a href="#services">Contact lenses</a>
+    <a href="#services">Frame repairs</a>
+    <a href="#book">Book online</a>
+  </div>
+  <div>
+    <h4>Visit</h4>
+    <a href="https://maps.google.com/?q=Hawley+Lane+Mall+Trumbull+CT" target="_blank" rel="noopener">Hawley Lane Mall</a>
+    <a href="tel:+12033789462">203-378-9462</a>
+    <a href="#visit">Hours</a>
+  </div>
+  <div class="foot-bottom">
+    <span>© <span id="yr"></span> Hawley Lane Opticians · Trumbull, CT</span>
+    <span class="powered">Demo preview · online booking by InvuBook</span>
+  </div>
+</div></footer>
+
+<!-- highlight today's hours + year -->
+<script>
+  (function(){
+    try{
+      var d=new Date().getDay();
+      var row=document.querySelector('#hours tr[data-d="'+d+'"]');
+      if(row) row.classList.add('today');
+      document.getElementById('yr').textContent=new Date().getFullYear();
+    }catch(e){}
+  })();
+</script>
+
+<!-- InvuBook live booking (Hawley Lane tenant) -->
+<script src="https://book.invubook.com/api/embed.js"
+        data-key="pk_5e6769e9b2c7418186d3b98ccbdaf1c0"
+        data-mode="inline"
+        data-target="booking-widget"
+        data-primary="#7a0002"></script>
+
+</body>
+</html>
